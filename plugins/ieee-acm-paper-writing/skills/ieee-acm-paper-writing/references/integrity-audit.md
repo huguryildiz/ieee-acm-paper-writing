@@ -316,7 +316,8 @@ Check that:
 - contributions match delivered artifacts and evaluated findings;
 - notation, units, datasets, baselines, metrics, and sample counts are stable;
 - method choices described in prose match code and configuration;
-- results match displayed tables and figures;
+- results match displayed tables and figures, and no figure encoding overstates them (see the
+  figure integrity checks in [manuscript-structure-style.md](manuscript-structure-style.md));
 - discussion distinguishes observation, interpretation, mechanism, and generalization;
 - limitations cover material internal, construct, and external validity threats;
 - venue rules and disclosure statements are verified separately from scientific claims.

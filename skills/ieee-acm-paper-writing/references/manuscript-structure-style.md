@@ -537,6 +537,35 @@ not, the sentence has no basis at all.
 - Avoid repeating identical data in prose, figure, and table.
 - Follow current accessibility, color, resolution, and file-format rules.
 
+### Figure integrity
+
+A figure can overstate a result even when every plotted value is correct. These checks concern
+what the encoding lets a reader conclude; venue rules on size, resolution, and format stay separate.
+Apply them when the figure, its source data, or its plotting code is available. Otherwise, check the
+caption and the prose, and send each item that cannot be judged to `Author queries`.
+
+- Bars, and areas filled down to the axis, start at zero when their length or area encodes
+  magnitude, because the reader judges that magnitude from the baseline. This rule does not cover
+  uncertainty bands, interval bars, a region filled between two curves, or the inner segments of a
+  stacked chart. A truncated value axis on points or lines is acceptable when the caption or an
+  axis break shows it.
+- Each error bar or band names what it shows (standard deviation, standard error, confidence
+  interval, or percentile range), the number of runs or samples, and what one run is (seed,
+  topology, trace, or device).
+- Missing, zero, infeasible, timed-out, and excluded points look different. A line does not
+  connect across a missing point unless the caption calls the segment an interpolation.
+- A logarithmic axis states its base, and the caption says how zero or negative values were
+  handled.
+- Panels that are meant to be compared share axis limits and normalization, or the caption says
+  that they do not.
+- Two value axes on one panel need a reason. Aligned panels usually serve better, and the axis
+  ranges must not be set to make two curves appear to track each other.
+- Color is never the only way to tell series apart. Line style, marker, or a direct label carries
+  the same distinction, so the figure still works in grayscale and for color-blind readers.
+- Smoothing, binning, and averaging windows are stated with their parameters. A smoothed curve
+  does not replace the raw series when the trend claim depends on it.
+- Size and area encode magnitude through area, not through radius. Decorative 3D is avoided.
+
 ## Mathematical notation and equation editing
 
 These conventions follow IEEE Publication Operations editorial practice (*Editing Mathematics*) and

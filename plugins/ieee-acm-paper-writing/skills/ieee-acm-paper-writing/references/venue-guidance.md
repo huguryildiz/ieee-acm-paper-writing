@@ -24,6 +24,26 @@ Formatting authority comes from current official instructions and templates. Sci
 comes from verified evidence. A template cannot justify a scientific claim, and a published paper
 cannot substitute for a current submission rule.
 
+### Extending a prior conference or workshop paper
+
+A journal submission that grows out of the authors' own conference or workshop paper is checked
+against the target venue's prior-publication policy, not against a remembered rule.
+
+- Locate the venue's current policy on prior and concurrent publication. Do not assume a fixed
+  share of new material. When the inspected policy gives no numerical threshold, say so; use
+  `unverified venue rule` only when the policy cannot be found or stays unclear.
+- Cite the earlier version in the manuscript and state what the journal version adds: new
+  analysis, new experiments, proofs, or extended evaluation. Record the differences that the
+  supplied versions or an explicit author statement confirm, and send missing or unclear
+  differences to `Author queries`.
+- Expect the similarity check to flag text reused from the earlier version. Identify reused
+  passages and route them to `Author queries` with the venue's rule on reuse, rather than
+  paraphrasing them silently.
+- Verify whether the venue asks for a separate summary of differences in the cover letter or a
+  first-page footnote, and whether copyright on the earlier version restricts reuse of its figures.
+- Where the venue requires author anonymity, follow its rule for how the earlier version is cited,
+  so that the citation itself does not reveal the authors.
+
 ## IEEE-oriented checks
 
 - Identify the exact journal, Transactions title, magazine, letter, or conference.
@@ -35,7 +55,9 @@ cannot substitute for a current submission rule.
   domain-specific noun phrases from the manuscript's verified terminology. Treat the count and
   ordering as editorial choices, not as venue requirements.
 - Verify review anonymity and whether acknowledgments, repository links, and self-citations require
-  masking.
+  masking. Where the venue requires author anonymity, check the self-citation form against the
+  venue's stated rule (some ask for third-person citation such as "the method in [5]", others for
+  anonymized entries), and check whether the venue requires PDF metadata without author names.
 - Verify reference style details, early-access treatment, datasets/software citations, and
   supplementary-file naming.
 - Verify figure formats, resolution, fonts, color accessibility, and permission requirements.
@@ -290,7 +312,7 @@ Before declaring compliance, record:
 2. official sources and access date;
 3. template and compilation mode;
 4. length and supplementary-material treatment;
-5. anonymity and metadata checks;
+5. anonymity and metadata checks, and the prior-publication status of any earlier version;
 6. bibliography and citation requirements;
 7. figures, tables, accessibility, and permissions;
 8. artifact, data, and code declarations;
