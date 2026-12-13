@@ -694,6 +694,12 @@ tests/                       # Evaluation-runner and validator regression tests
 vercel.json                  # Static-site build and output configuration
 ```
 
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146672.svg)](https://doi.org/10.5281/zenodo.25146672)
+
+Cite the [13 December 2026 snapshot](https://doi.org/10.5281/zenodo.25146673) to identify this exact archive. The [project DOI](https://doi.org/10.5281/zenodo.25146672) covers all versions.
+
 ## License
 
 [MIT](LICENSE) 2026 © Hüseyin Uğur Yıldız
