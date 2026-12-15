@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this skill, please cite the software and the exact release you installed."
 title: "IEEE/ACM Engineering Paper Writing Skill"
+doi: "10.5281/zenodo.25146672"
 type: software
 authors:
   - family-names: "Yıldız"
